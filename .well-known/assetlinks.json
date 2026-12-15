@@ -1,1 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ebnwork.twa",
+      "sha256_cert_fingerprints": [
+        "3D:86:D2:72:3A:E3:4D:1F:1E:3A:F6:26:3D:25:99:25:82:C6:57:0A:FE:91:92:81:51:19:05:5B:74:F0:28:C3"
+      ]
+    }
+  }
+]
 
